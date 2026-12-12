@@ -2122,7 +2122,10 @@
 		}
 	},
 	"another_shiro": {
-		"name": "another_shiro",
+		"name": {
+			"en": "another_shiro",
+			"jp": "Shiro白"
+		},
 		"links": {
 			"twitter": "https://x.com/another_shiro",
 			"bluesky": "https://bsky.app/profile/anothershiro.bsky.social",
@@ -2130,6 +2133,17 @@
 			"soundcloud": "https://soundcloud.com/hippiechickie24",
 			"website": "https://anothershiro.netlify.app",
 			"vgmdb": "https://vgmdb.net/artist/74073"
+		}
+	},
+	"BOYCEE": {
+		"name": "BOYCEE",
+		"links": {
+			"twitter": "https://x.com/another_shiro",
+			"bluesky": "https://bsky.app/profile/anothershiro.bsky.social",
+			"youtube": "https://www.youtube.com/channel/UCkZ1QrqHwxnrW56YNf2GNaA",
+			"soundcloud": "https://soundcloud.com/hippiechickie24",
+			"website": "https://anothershiro.netlify.app",
+			"vgmdb": "https://vgmdb.net/artist/74090"
 		}
 	},
 	"Hikari Niji": {
@@ -4277,37 +4291,6 @@
 	"Ashley": {
 		"name": "Ashley"
 	},
-	"SampleEN": {
-		"name": "SampleEN",
-		"links": {
-			"twitter": "link",
-			"bluesky": "link",
-			"bandcamp": "link",
-			"youtube": "link",
-			"soundcloud": "link",
-			"apple": "link",
-			"spotify": "link",
-			"website": "link",
-			"vgmdb": "link"
-		}
-	},
-	"SampleJP": {
-		"name": {
-			"en": "Sample",
-			"jp": "Sample"
-		},
-		"links": {
-			"twitter": "link",
-			"bluesky": "link",
-			"bandcamp": "link",
-			"youtube": "link",
-			"soundcloud": "link",
-			"apple": "link",
-			"spotify": "link",
-			"website": "link",
-			"vgmdb": "link"
-		}
-	},
 	"2416": {
 		"name": "2416",
 		"links": {
@@ -4415,6 +4398,83 @@
 			"spotify": "https://open.spotify.com/artist/4XOFQzwQIEtTRJNBAkcjKA",
 			"website": "https://linktr.ee/leifickson",
 			"vgmdb": "https://vgmdb.net/artist/74112"
+		}
+	},
+	"Millman": {
+		"name": "Millman",
+		"links": {
+			"website": "https://www.fiverr.com/millmen",
+			"vgmdb": "https://vgmdb.net/artist/86213"
+		}
+	},
+	"Eric Castiglia": {
+		"name": "Eric Castiglia",
+		"links": {
+			"bandcamp": "https://castigliaeric.bandcamp.com",
+			"youtube": "https://www.youtube.com/user/supercast",
+			"soundcloud": "https://soundcloud.com/user-549248203",
+			"spotify": "https://open.spotify.com/artist/6vGC6bQvCeRHHXp9JB4JRj",
+			"website": "https://www.ericcastiglia.com",
+			"vgmdb": "https://vgmdb.net/artist/86212"
+		}
+	},
+	"Suiren": {
+		"name": "Suiren",
+		"links": {
+			"twitter": "https://x.com/SuicchiWAV",
+			"bluesky": "https://bsky.app/profile/suicchiwav.bsky.social",
+			"youtube": "https://www.youtube.com/@suicchiwav",
+			"soundcloud": "https://soundcloud.com/ohnonono",
+			"website": "https://suicchiwav.carrd.co",
+			"vgmdb": "https://vgmdb.net/artist/84985"
+		}
+	},
+	"Fox from Diluvian": {
+		"name": "Fox from Diluvian",
+		"links": {
+			"youtube": "https://www.youtube.com/c/FoxArt",
+			"soundcloud": "https://soundcloud.com/fox_art",
+			"vgmdb": "https://vgmdb.net/artist/86216"
+		}
+	},
+	"JunbugP": {
+		"name": "JunbugP",
+		"links": {
+			"twitter": "https://x.com/JunbugP",
+			"youtube": "https://www.youtube.com/@JunbugP",
+			"website": "https://junbugp.carrd.co",
+			"vgmdb": "https://vgmdb.net/artist/84984"
+		}
+	},
+	"SampleEN": {
+		"name": "SampleEN",
+		"links": {
+			"twitter": "link",
+			"bluesky": "link",
+			"bandcamp": "link",
+			"youtube": "link",
+			"soundcloud": "link",
+			"apple": "link",
+			"spotify": "link",
+			"website": "link",
+			"vgmdb": "link"
+		}
+	},
+	"SampleJP": {
+		"name": {
+			"en": "Sample",
+			"jp": "Sample"
+		},
+		"links": {
+			"twitter": "link",
+			"bluesky": "link",
+			"bandcamp": "link",
+			"youtube": "link",
+			"soundcloud": "link",
+			"apple": "link",
+			"spotify": "link",
+			"website": "link",
+			"vgmdb": "link"
 		}
 	}
 }
