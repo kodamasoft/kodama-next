@@ -15,8 +15,8 @@
 		"image": "/assets/discography/backgrounds/CD0009.png",
 		"image_size": "width",
 		"image_position": "bottom",
-		"overlay": 0.45,
-		"bottom_space": "15vw",
+		"overlay": 0.65,
+		"bottom_space": "37vw",
 		"panel_text_color": "fefbe8",
 		"panel_color": "330e2c"
 	},
