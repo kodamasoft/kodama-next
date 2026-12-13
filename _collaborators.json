@@ -4277,37 +4277,6 @@
 	"Ashley": {
 		"name": "Ashley"
 	},
-	"SampleEN": {
-		"name": "SampleEN",
-		"links": {
-			"twitter": "link",
-			"bluesky": "link",
-			"bandcamp": "link",
-			"youtube": "link",
-			"soundcloud": "link",
-			"apple": "link",
-			"spotify": "link",
-			"website": "link",
-			"vgmdb": "link"
-		}
-	},
-	"SampleJP": {
-		"name": {
-			"en": "Sample",
-			"jp": "Sample"
-		},
-		"links": {
-			"twitter": "link",
-			"bluesky": "link",
-			"bandcamp": "link",
-			"youtube": "link",
-			"soundcloud": "link",
-			"apple": "link",
-			"spotify": "link",
-			"website": "link",
-			"vgmdb": "link"
-		}
-	},
 	"2416": {
 		"name": "2416",
 		"links": {
@@ -4415,6 +4384,45 @@
 			"spotify": "https://open.spotify.com/artist/4XOFQzwQIEtTRJNBAkcjKA",
 			"website": "https://linktr.ee/leifickson",
 			"vgmdb": "https://vgmdb.net/artist/74112"
+		}
+	},
+	"57_dayo": {
+		"name": "57_dayo",
+		"links": {
+			"twitter": "https://x.com/57_dayo",
+			"website": "https://57f.ju.mp",
+			"vgmdb": "https://vgmdb.net/artist/64405"
+		}
+	},
+	"SampleEN": {
+		"name": "SampleEN",
+		"links": {
+			"twitter": "link",
+			"bluesky": "link",
+			"bandcamp": "link",
+			"youtube": "link",
+			"soundcloud": "link",
+			"apple": "link",
+			"spotify": "link",
+			"website": "link",
+			"vgmdb": "link"
+		}
+	},
+	"SampleJP": {
+		"name": {
+			"en": "Sample",
+			"jp": "Sample"
+		},
+		"links": {
+			"twitter": "link",
+			"bluesky": "link",
+			"bandcamp": "link",
+			"youtube": "link",
+			"soundcloud": "link",
+			"apple": "link",
+			"spotify": "link",
+			"website": "link",
+			"vgmdb": "link"
 		}
 	}
 }

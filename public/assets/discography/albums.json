@@ -535,9 +535,9 @@
 	},
 	"wind-run": {
 		"id": "KSCD-0002",
-		"releaseDate": "2026-12-31T00:00:00+0200",
-		"name": "Wind Run / Casio Lamb",
-		"cover": "/assets/discography/covers/CD0002.png",
+		"releaseDate": "2026-12-30T11:00:00+0200",
+		"name": "wind run",
+		"cover": "/assets/discography/covers/CD0010.png",
 		"coverColor": "#2f6af4",
 		"website": "/releases/wind-run"
 	}
