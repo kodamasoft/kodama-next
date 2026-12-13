@@ -12,7 +12,6 @@
 	"background": {
 		"color": "b7f5ff",
 		"image": "/assets/discography/backgrounds/CD0010.png",
-		"bottom_space": "54.8vw",
 		"text_color": "000000",
 		"image_attachment": "fixed"
 	},
