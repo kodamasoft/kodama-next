@@ -526,19 +526,19 @@
 		"youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_kTOlCvSw6Tx3sLLPVqz-pLFmT_toWZKeE",
 		"deezer": "https://deezer.com/album/1123430452"
     },"diary-of-a-nobody": {
-		"id": "KSCD-0002",
+		"id": "KSCD-0009",
 		"releaseDate": "2026-12-31T00:00:00+0200",
 		"name": "The Diary of a Nobody / KoDyMaxx",
-		"cover": "/assets/discography/covers/CD0002.png",
+		"cover": "/assets/discography/covers/CD0009.png",
 		"coverColor": "#2f6af4",
 		"website": "/releases/diary-of-a-nobody"
 	},
 	"wind-run": {
-		"id": "KSCD-0002",
+		"id": "KSCD-0010",
 		"releaseDate": "2026-12-30T11:00:00+0200",
 		"name": "wind run",
 		"cover": "/assets/discography/covers/CD0010.png",
-		"coverColor": "#2f6af4",
+		"coverColor": "#f7e1e4",
 		"website": "/releases/wind-run"
 	}
 }
