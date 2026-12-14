@@ -1,0 +1,365 @@
+/*
+ * LA-MULANA -Songs of the 8th Child- EX (CD edition)
+ * Announcement dialog, CD page, sub-page header and album-page link.
+ *
+ * Colors come from the --lm-* tokens set on .theme-la-mulana (la-mulana.css);
+ * every element styled here lives inside that wrapper. Font variables are
+ * referenced directly because they are only defined on the lmFontVars
+ * elements, not on the theme wrapper.
+ */
+
+.theme-la-mulana {
+    --lm-paper-border: #8a6a3a;
+    --lm-backdrop: rgb(0 0 0 / 0.72);
+}
+
+/* Shared type styles */
+.lm-cd-pixel {
+    font-family: var(--font-press-start-2p, 'Press Start 2P', monospace);
+}
+
+.lm-cd-mono {
+    font-family: var(--font-share-tech-mono, 'Share Tech Mono', 'Courier New', monospace);
+}
+
+/* Product shot, framed like a paper card */
+.lm-cd-shot {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 2px solid var(--lm-paper-border);
+}
+
+/* Outlined pixel button (dialog CTA, album-page link) */
+.lm-cd-outline-btn {
+    display: inline-block;
+    font-family: var(--font-press-start-2p, 'Press Start 2P', monospace);
+    font-size: 0.55rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--lm-amber);
+    border: 1px solid var(--lm-green);
+    padding: 0.75rem 1rem;
+    text-decoration: none;
+    transition: background 0.15s, color 0.15s;
+}
+
+.lm-cd-outline-btn:hover,
+.lm-cd-outline-btn:focus-visible {
+    background: var(--lm-green);
+    color: var(--lm-black);
+}
+
+/* ------------------------------------------------------------------ */
+/* Announcement dialog                                                 */
+/* ------------------------------------------------------------------ */
+
+/* The <dialog> itself is a transparent click target for the backdrop;
+   the visible frame is .lm-cd-modal__frame. */
+.lm-cd-modal {
+    /* Tailwind's preflight zeroes margins; restore the UA centering. */
+    margin: auto;
+    width: min(648px, calc(100% - 2rem));
+    max-width: none;
+    max-height: none;
+    padding: 4px; /* room for the outer outline */
+    border: none;
+    background: transparent;
+    color: var(--lm-white);
+    overflow: visible;
+    outline: none;
+}
+
+.lm-cd-modal::backdrop {
+    background: var(--lm-backdrop);
+}
+
+.lm-cd-modal[open] {
+    animation: lm-cd-modal-in 0.2s ease-out;
+}
+
+@keyframes lm-cd-modal-in {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .lm-cd-modal[open] {
+        animation: none;
+    }
+}
+
+/* Lock page scroll while the dialog is open. */
+body:has(.lm-cd-modal[open]) {
+    overflow: hidden;
+}
+
+.lm-cd-modal__frame {
+    position: relative;
+    max-height: calc(100vh - 2rem);
+    max-height: calc(100dvh - 2rem);
+    overflow-y: auto;
+    background: var(--lm-black);
+    /* Double green frame, like the in-game menus. */
+    border: 1px solid var(--lm-green);
+    outline: 1px solid var(--lm-dkgreen);
+    outline-offset: 3px;
+    box-shadow: 0 0 40px rgb(62 184 73 / 0.25);
+    padding: 3rem 1.75rem 1.75rem;
+    text-align: center;
+}
+
+.lm-cd-modal__close {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.7rem;
+    padding: 0.4rem;
+    line-height: 0;
+    background: none;
+    border: none;
+    color: var(--lm-cyan);
+    cursor: pointer;
+}
+
+.lm-cd-modal__close:hover,
+.lm-cd-modal__close:focus-visible {
+    color: var(--lm-amber);
+}
+
+.lm-cd-modal__title {
+    font-size: clamp(0.7rem, 2.4vw, 1rem);
+    line-height: 1.6;
+    color: var(--lm-amber);
+    margin: 1.5rem 0 1rem;
+}
+
+.lm-cd-modal__text {
+    font-size: 0.9rem;
+    line-height: 1.8;
+    letter-spacing: 0.03em;
+    max-width: 560px;
+    margin: 0 auto 1.75rem;
+}
+
+@media (max-width: 480px) {
+    .lm-cd-modal__frame {
+        padding: 2.75rem 1.1rem 1.25rem;
+    }
+}
+
+/* Short viewports (phones in landscape): cap the product shot so the title
+   and the button stay visible without scrolling inside the dialog. */
+@media (max-height: 520px) {
+    .lm-cd-modal__frame {
+        padding: 2.25rem 1.25rem 1rem;
+    }
+
+    .lm-cd-modal .lm-cd-shot {
+        width: auto;
+        max-width: 100%;
+        max-height: 30vh;
+        margin: 0 auto;
+    }
+
+    .lm-cd-modal__title {
+        font-size: 0.75rem;
+        margin: 0.8rem 0 0.5rem;
+    }
+
+    .lm-cd-modal__text {
+        line-height: 1.6;
+        margin-bottom: 1rem;
+    }
+}
+
+/* ------------------------------------------------------------------ */
+/* Album page: permanent link in the call-to-action bar                */
+/* ------------------------------------------------------------------ */
+
+.lm-cd-cta-link {
+    letter-spacing: 0.15em;
+    padding: 0.6rem 0.9rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* CD page                                                             */
+/* ------------------------------------------------------------------ */
+
+.lm-cd-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: var(--lm-black);
+    color: var(--lm-white);
+}
+
+/* Shared content column: the header breadcrumb lines up with <main>. */
+.lm-cd-column {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+/* Header */
+.lm-cd-header {
+    background: var(--lm-black);
+    border-bottom: 1px solid var(--lm-dkgreen);
+}
+
+.lm-cd-breadcrumb {
+    border-top: 1px solid var(--lm-dkgreen);
+    padding: 0.7rem 0;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+}
+
+.lm-cd-breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+}
+
+.lm-cd-breadcrumb li {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.lm-cd-breadcrumb li + li::before {
+    content: '>';
+    color: var(--lm-green);
+}
+
+.lm-cd-breadcrumb a {
+    color: var(--lm-white);
+    opacity: 0.7;
+    text-decoration: none;
+    transition: color 0.15s, opacity 0.15s;
+}
+
+.lm-cd-breadcrumb a:hover {
+    color: var(--lm-amber);
+    opacity: 1;
+}
+
+.lm-cd-breadcrumb [aria-current='page'] {
+    color: var(--lm-amber);
+}
+
+/* Main column */
+.lm-cd-page {
+    flex: 1;
+    border-left: 1px solid var(--lm-dkgreen);
+    border-right: 1px solid var(--lm-dkgreen);
+    padding-top: 3rem;
+    padding-bottom: 4rem;
+    text-align: center;
+}
+
+.lm-cd-page__title {
+    font-size: clamp(0.75rem, 2.2vw, 1.05rem);
+    line-height: 1.6;
+    color: var(--lm-amber);
+    margin: 2.5rem 0 1.5rem;
+}
+
+.lm-cd-page__text {
+    font-size: 0.95rem;
+    letter-spacing: 0.04em;
+}
+
+.lm-cd-page__intro {
+    line-height: 2.1;
+    margin: 0 auto 2.5rem;
+}
+
+.lm-cd-page__note {
+    color: var(--lm-amber);
+    margin: 2.25rem 0;
+}
+
+.lm-cd-page__back {
+    margin-top: 3rem;
+}
+
+.lm-cd-page__back a {
+    color: var(--lm-amber);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* Spec table */
+.lm-cd-specs {
+    margin: 0;
+    border: 2px solid var(--lm-green);
+    text-align: left;
+}
+
+.lm-cd-specs__row {
+    display: grid;
+    grid-template-columns: minmax(8rem, 10rem) 1fr;
+    gap: 1rem;
+    align-items: center;
+    padding: 1rem 1.25rem;
+}
+
+.lm-cd-specs__row + .lm-cd-specs__row {
+    border-top: 1px solid var(--lm-dkgreen);
+}
+
+.lm-cd-specs dt {
+    font-size: 0.5rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--lm-amber);
+}
+
+.lm-cd-specs dd {
+    margin: 0;
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
+}
+
+/* Purchase button */
+.lm-cd-buy {
+    display: inline-block;
+    min-width: 22rem;
+    max-width: 100%;
+    padding: 1.4rem 2rem;
+    background: var(--lm-green);
+    border: 2px solid var(--lm-white);
+    color: var(--lm-black);
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    transition: background 0.15s;
+}
+
+a.lm-cd-buy:hover {
+    background: #5fd46a;
+}
+
+.lm-cd-buy[aria-disabled='true'] {
+    cursor: default;
+}
+
+@media (max-width: 600px) {
+    .lm-cd-specs__row {
+        grid-template-columns: 1fr;
+        gap: 0.4rem;
+    }
+
+    .lm-cd-buy {
+        min-width: 0;
+        width: 100%;
+        font-size: 0.65rem;
+    }
+}
