@@ -15,9 +15,9 @@ export const LM_CD = {
 	// Store URL for the purchase button; set to null to show a disabled
 	// "Purchase (coming soon)" button instead.
 	purchaseLink: 'https://kodamasounds.bandcamp.com/',
-	// Label of the active purchase button; drop "(coming soon)" once the CD
-	// is actually on sale.
-	purchaseLabel: 'Purchase (coming soon)',
+	// Label of the store button. The CD is not on sale yet, so it must not
+	// read as a purchase; switch to 'Purchase on Bandcamp' once sales open.
+	purchaseLabel: 'Coming soon on Bandcamp',
 };
 
 // The CD pages always link back to the LA-MULANA album, never to a slug
