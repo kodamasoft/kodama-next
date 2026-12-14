@@ -24,6 +24,10 @@ export default function LaMulanaCdHeader({ albumHref, albumTitle, current }) {
 							width={56}
 							height={56}
 							alt="Enga Musica"
+							// Small and above the fold, but never the LCP:
+							// keep it from competing with the product shot.
+							loading="eager"
+							fetchPriority="low"
 						/>
 					</Link>
 				}

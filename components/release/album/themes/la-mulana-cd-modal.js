@@ -83,6 +83,11 @@ export default function LaMulanaCdModal() {
 						width={LM_CD.imageWidth}
 						height={LM_CD.imageHeight}
 						sizes="(max-width: 700px) 100vw, 600px"
+						// Inside a closed <dialog>, a lazy image would wait
+						// for showModal(); fetch it right away instead. No
+						// `priority` preload: the dialog may stay closed.
+						loading="eager"
+						fetchPriority="high"
 						className="lm-cd-shot"
 					/>
 				</Link>

@@ -12,8 +12,12 @@ export const LM_CD = {
 	releaseDate: 'January 2027',
 	catalog: 'KSEM-0002~3',
 	price: 'JPY ¥3,000',
-	// Set to a store URL once sales open; the button stays disabled until then.
-	purchaseLink: null,
+	// Store URL for the purchase button; set to null to show a disabled
+	// "Purchase (coming soon)" button instead.
+	purchaseLink: 'https://kodamasounds.bandcamp.com/',
+	// Label of the active purchase button; drop "(coming soon)" once the CD
+	// is actually on sale.
+	purchaseLabel: 'Purchase (coming soon)',
 };
 
 // The CD pages always link back to the LA-MULANA album, never to a slug

@@ -57,7 +57,9 @@ export default function LaMulanaCdPage({ album }) {
 						width={LM_CD.imageWidth}
 						height={LM_CD.imageHeight}
 						sizes="(max-width: 960px) 100vw, 910px"
+						// LCP element: preloaded and fetched ahead of the logos.
 						priority
+						fetchPriority="high"
 						className="lm-cd-shot"
 					/>
 
@@ -94,7 +96,7 @@ export default function LaMulanaCdPage({ album }) {
 							rel="noopener noreferrer"
 							className="lm-cd-pixel lm-cd-buy"
 						>
-							Purchase
+							{LM_CD.purchaseLabel}
 						</a>
 					) : (
 						<span
