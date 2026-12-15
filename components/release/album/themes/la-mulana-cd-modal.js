@@ -2,13 +2,14 @@ import { useEffect, useRef } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { lmFontVars } from './la-mulana-fonts';
-import { LM_CD } from './la-mulana-cd';
+import { LM_CD, useLmCdCopy } from './la-mulana-cd';
 
 // Bump this key to show the modal again to visitors who already closed it.
 const STORAGE_KEY = 'lm-cd-modal-dismissed-v1';
 
 export default function LaMulanaCdModal() {
 	const dialogRef = useRef(null);
+	const copy = useLmCdCopy();
 
 	// The <dialog> is rendered closed on the server and opened with
 	// showModal() after mount, which gives us the top layer, ::backdrop,
@@ -50,6 +51,7 @@ export default function LaMulanaCdModal() {
 		<dialog
 			ref={dialogRef}
 			tabIndex={-1}
+			lang={copy.lang}
 			aria-labelledby="lm-cd-modal-title"
 			onClose={onClose}
 			onClick={onBackdropClick}
@@ -59,7 +61,7 @@ export default function LaMulanaCdModal() {
 				<button
 					type="button"
 					onClick={close}
-					aria-label="Close"
+					aria-label={copy.close}
 					className="lm-cd-modal__close"
 				>
 					<svg
@@ -79,7 +81,7 @@ export default function LaMulanaCdModal() {
 				<Link href={LM_CD.href} onClick={close} className="block">
 					<Image
 						src={LM_CD.image}
-						alt={LM_CD.title + ' CD set'}
+						alt={copy.imageAlt}
 						width={LM_CD.imageWidth}
 						height={LM_CD.imageHeight}
 						sizes="(max-width: 700px) 100vw, 600px"
@@ -96,20 +98,17 @@ export default function LaMulanaCdModal() {
 					id="lm-cd-modal-title"
 					className="lm-cd-pixel lm-cd-modal__title"
 				>
-					Limited 2-CD expanded edition coming soon!
+					{copy.modalTitle}
 				</h2>
 
-				<p className="lm-cd-mono lm-cd-modal__text">
-					{LM_CD.title} arrives on physical disc in{' '}
-					{LM_CD.releaseDate} as a limited-edition 2-CD set.
-				</p>
+				<p className="lm-cd-mono lm-cd-modal__text">{copy.modalText}</p>
 
 				<Link
 					href={LM_CD.href}
 					onClick={close}
 					className="lm-cd-outline-btn"
 				>
-					View the CD release details
+					{copy.modalButton}
 				</Link>
 			</div>
 		</dialog>

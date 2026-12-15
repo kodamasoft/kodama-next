@@ -9,17 +9,9 @@ import { lmFontVars } from '../../../components/release/album/themes/la-mulana-f
 import {
 	LM_CD,
 	LM_ALBUM_HREF,
+	useLmCdCopy,
 } from '../../../components/release/album/themes/la-mulana-cd';
 import { getReleaseBySlug } from '../../../lib/api';
-
-const ROWS = [
-	{ label: 'Title', value: LM_CD.title },
-	{ label: 'Circle', value: LM_CD.circle },
-	{ label: 'Format', value: LM_CD.format },
-	{ label: 'Release Date', value: LM_CD.releaseDate },
-	{ label: 'Catalog', value: LM_CD.catalog },
-	{ label: 'Price', value: LM_CD.price },
-];
 
 export default function LaMulanaCdPage({ album }) {
 	const { locale } = useRouter();
@@ -27,9 +19,8 @@ export default function LaMulanaCdPage({ album }) {
 		typeof val === 'object' && val !== null
 			? val[locale] || val.en || Object.values(val)[0]
 			: val;
+	const copy = useLmCdCopy();
 	const pageTitle = LM_CD.title + ' (CD) - KodamaSounds';
-	const description =
-		'Limited 2-CD expanded edition of LA-MULANA -Songs of the 8th Child-, with 9 newly arranged tracks and a 16-page booklet.';
 
 	return (
 		<>
@@ -37,7 +28,7 @@ export default function LaMulanaCdPage({ album }) {
 				<title>{pageTitle}</title>
 				<link rel="shortcut icon" href="/favicons/favicon.ico" />
 				<meta property="og:title" content={pageTitle} />
-				<meta property="og:description" content={description} />
+				<meta property="og:description" content={copy.description} />
 				<meta property="og:image" content={LM_CD.image} />
 				<meta property="og:type" content="website" />
 				<meta name="theme-color" content={'#' + album.color} />
@@ -47,13 +38,13 @@ export default function LaMulanaCdPage({ album }) {
 				<LaMulanaCdHeader
 					albumHref={LM_ALBUM_HREF}
 					albumTitle={getLocalized(album.title)}
-					current="CD Edition"
+					current={copy.breadcrumb}
 				/>
 
-				<main className="lm-cd-page lm-cd-column">
+				<main lang={copy.lang} className="lm-cd-page lm-cd-column">
 					<Image
 						src={LM_CD.image}
-						alt={LM_CD.title + ' CD set'}
+						alt={copy.imageAlt}
 						width={LM_CD.imageWidth}
 						height={LM_CD.imageHeight}
 						sizes="(max-width: 960px) 100vw, 910px"
@@ -68,15 +59,11 @@ export default function LaMulanaCdPage({ album }) {
 					</h1>
 
 					<p className="lm-cd-mono lm-cd-page__text lm-cd-page__intro">
-						Return to the ruins with the complete edition of{' '}
-						<em>Songs of the 8th Child</em>. This 2-CD set expands
-						the album with 9 newly arranged tracks, and comes with a
-						16-page booklet of liner notes, illustrations, and
-						commentary from the artists and special guests.
+						{copy.intro}
 					</p>
 
 					<dl className="lm-cd-specs">
-						{ROWS.map(({ label, value }) => (
+						{copy.specs.map(([label, value]) => (
 							<div key={label} className="lm-cd-specs__row">
 								<dt className="lm-cd-pixel">{label}</dt>
 								<dd className="lm-cd-mono">{value}</dd>
@@ -85,8 +72,7 @@ export default function LaMulanaCdPage({ album }) {
 					</dl>
 
 					<p className="lm-cd-mono lm-cd-page__text lm-cd-page__note">
-						Additional details and the complete tracklist will be
-						announced soon.
+						{copy.note}
 					</p>
 
 					{LM_CD.purchaseLink ? (
@@ -96,19 +82,19 @@ export default function LaMulanaCdPage({ album }) {
 							rel="noopener noreferrer"
 							className="lm-cd-pixel lm-cd-buy"
 						>
-							{LM_CD.purchaseLabel}
+							{copy.purchase}
 						</a>
 					) : (
 						<span
 							className="lm-cd-pixel lm-cd-buy"
 							aria-disabled="true"
 						>
-							Purchase (coming soon)
+							{copy.purchaseDisabled}
 						</span>
 					)}
 
 					<p className="lm-cd-mono lm-cd-page__text lm-cd-page__back">
-						<Link href={LM_ALBUM_HREF}>Back to the main page</Link>
+						<Link href={LM_ALBUM_HREF}>{copy.back}</Link>
 					</p>
 				</main>
 

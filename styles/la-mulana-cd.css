@@ -363,3 +363,47 @@ a.lm-cd-buy:hover {
         font-size: 0.65rem;
     }
 }
+
+/* ------------------------------------------------------------------ */
+/* Japanese copy                                                       */
+/* ------------------------------------------------------------------ */
+
+/* Press Start 2P and Share Tech Mono have no kana/kanji, so Japanese text
+   switches to DotGothic16 and gets sizes tuned for legibility. The <h1>
+   stays in Press Start 2P: the album title is Latin. */
+.lm-cd-modal:lang(ja) .lm-cd-mono,
+.lm-cd-modal:lang(ja) .lm-cd-pixel,
+.lm-cd-modal:lang(ja) .lm-cd-outline-btn,
+.lm-cd-page:lang(ja) .lm-cd-mono,
+.lm-cd-page:lang(ja) .lm-cd-buy,
+.lm-cd-page:lang(ja) .lm-cd-specs dt {
+    font-family: var(--font-dotgothic16, 'DotGothic16'), var(--font-share-tech-mono, 'Share Tech Mono'), 'Noto Sans JP', sans-serif;
+}
+
+.lm-cd-modal:lang(ja),
+.lm-cd-page:lang(ja) {
+    /* Break Japanese between phrases, not mid-word (Chromium only; other
+       browsers fall back to normal line breaking). */
+    word-break: auto-phrase;
+}
+
+.lm-cd-modal:lang(ja) .lm-cd-modal__title {
+    font-size: clamp(0.95rem, 2.6vw, 1.2rem);
+    letter-spacing: 0.05em;
+}
+
+.lm-cd-modal:lang(ja) .lm-cd-outline-btn {
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+}
+
+.lm-cd-page:lang(ja) .lm-cd-specs dt {
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    line-height: 1.6;
+}
+
+.lm-cd-page:lang(ja) .lm-cd-buy {
+    font-size: 1.05rem;
+    letter-spacing: 0.15em;
+}
