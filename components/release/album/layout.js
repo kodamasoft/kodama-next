@@ -98,6 +98,8 @@ export default function ReleaseLayout({ release }) {
 	const ReleaseYouTubeEmbed = theme.components.ReleaseYouTubeEmbed;
 	const ReleaseCredits = theme.components.ReleaseCredits;
 	const ReleaseFooter = theme.components.ReleaseFooter;
+	// Optional theme slot for page-level overlays (e.g. an announcement modal).
+	const ReleaseOverlay = theme.components.ReleaseOverlay;
 
 	// Handle localized title with fallback
 	const getLocalizedTitle = (title) => {
@@ -237,6 +239,7 @@ export default function ReleaseLayout({ release }) {
 					footer_string={release.footer}
 					title={release.title}
 				/>
+				{ReleaseOverlay && <ReleaseOverlay slug={release.slug} />}
 			</div>
 		</>
 	);
