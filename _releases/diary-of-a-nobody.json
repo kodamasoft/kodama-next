@@ -2,7 +2,7 @@
 	"slug": "diary-of-a-nobody",
 	"logo": "/assets/discography/logos/CD0009.png",
 	"color": "e68cdd",
-	"soundcloud_track_id": "2136875400",
+	"soundcloud_track_id": "2460503841",
 	"cover": "/assets/discography/covers/CD0009.png",
 	"header": {
 		"image": "/assets/discography/headers/CD0009.png",
@@ -42,26 +42,6 @@
 		"booth": {
 			"name": "BOOTH",
 			"link": "https://kodamasoft.booth.pm/items/9209531"
-		},
-		"diverse": {
-			"name": "Diverse Direct",
-			"link": "",
-			"physical": true
-		},
-		"melonbooks": {
-			"name": "Melonbooks",
-			"link": "",
-			"physical": true
-		},
-		"akibahobby": {
-			"name": "AKIBA-HOBBY",
-			"link": "",
-			"physical": true
-		},
-		"bandcampPhysical": {
-			"name": "Bandcamp (Physical)",
-			"link": "",
-			"physical": true
 		}
 	},
 	"tracklist": {
@@ -967,7 +947,7 @@
 			]
 		}
 	},
-	"youtube_id": "Xr23M-R8mAY",
+	"youtube_id": "6e0On5ex4nc",
 	"credits": {
 		"1": {
 			"role": "Performance",
