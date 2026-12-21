@@ -548,6 +548,7 @@
 		"coverColor": "##38212b",
         "bandcamp": "https://kodamasounds.bandcamp.com/album/the-diary-of-a-nobody",
         "booth": "https://kodamasoft.booth.pm/items/9209531",
+        "vgmdb": "https://vgmdb.net/album/166599",
 		"website": "/releases/diary-of-a-nobody"
 	},
 	"wind-run": {
@@ -556,6 +557,8 @@
 		"name": "wind run",
 		"cover": "/assets/discography/covers/CD0010.png",
 		"coverColor": "#f7e1e4",
+        "bandcamp": "https://kodamasounds.bandcamp.com/album/wind-run",
+        "booth": "https://kodamasoft.booth.pm/items/9379288",
 		"website": "/releases/wind-run"
 	}
 }
