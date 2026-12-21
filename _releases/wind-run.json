@@ -2,7 +2,7 @@
 	"slug": "wind-run",
 	"logo": "/assets/discography/logos/CD0010.png",
 	"color": "e359be",
-	"soundcloud_track_id": "2136875400",
+	"soundcloud_track_id": "2461348608",
 	"cover": "/assets/discography/covers/CD0010.png",
 	"header": {
 		"image": "/assets/discography/headers/CD0010.png",
@@ -13,9 +13,10 @@
 	"background": {
 		"color": "b7f5ff",
 		"image": "/assets/discography/backgrounds/CD0010.png",
-		"text_color": "2a4228",
-		"panel_color": "437027",
-		"image_attachment": "fixed"
+		"text_color": "2b4029",
+		"panel_color": "74d6c9",
+		"image_attachment": "fixed",
+		"panel_text_color": "000000"
 	},
 	"title": "wind run / Casio Lamb",
 	"circle": {
