@@ -4,6 +4,7 @@
 @import './namco70th/gamesoundcollage.css';
 @import './namco70th/ironfist.css';
 @import './la-mulana.css';
+@import './la-mulana-cd.css';
 
 @plugin '@tailwindcss/typography';
 @plugin '@headlessui/tailwindcss';

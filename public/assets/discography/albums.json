@@ -525,12 +525,29 @@
 		"appleMusic": "https://music.apple.com/album/6821729992",
 		"youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_kTOlCvSw6Tx3sLLPVqz-pLFmT_toWZKeE",
 		"deezer": "https://deezer.com/album/1123430452"
+    },
+	"meadow": {
+        "id": "KSDS-0004",
+        "releaseDate": "2026-11-28T00:00:00+0200",
+        "name": "meadow",
+        "cover": "/assets/discography/covers/KSDS-0004.png",
+        "coverColor": "#d09bbc",
+        "bandcamp": "https://kodamasounds.bandcamp.com/track/meadow",
+        "booth": "https://kodamasoft.booth.pm/items/9157714",
+        "vgmdb": "https://vgmdb.net/album/165993",
+        "mv": "https://www.youtube.com/watch?v=PvBh9sSHa1Y",
+		"spotify": "https://open.spotify.com/album/40laRiqLt3cKVHD5wPpxEj",
+		"appleMusic": "https://music.apple.com/album/meadow-single/6841148245",
+		"youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_l5IFoLAte1f6DDOea98WvDLhYrVjeLGhg",
+		"deezer": "https://www.deezer.com/album/1160286111"
     },"diary-of-a-nobody": {
 		"id": "KSCD-0009",
-		"releaseDate": "2026-12-31T00:00:00+0200",
-		"name": "The Diary of a Nobody / KoDyMaxx",
+		"releaseDate": "2026-12-30T11:00:00+0200",
+		"name": "The Diary of a Nobody",
 		"cover": "/assets/discography/covers/CD0009.png",
-		"coverColor": "#2f6af4",
+		"coverColor": "##38212b",
+        "bandcamp": "https://kodamasounds.bandcamp.com/album/the-diary-of-a-nobody",
+        "booth": "https://kodamasoft.booth.pm/items/9209531",
 		"website": "/releases/diary-of-a-nobody"
 	},
 	"wind-run": {
