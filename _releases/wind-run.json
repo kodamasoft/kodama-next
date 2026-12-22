@@ -1,0 +1,307 @@
+{
+	"slug": "wind-run",
+	"logo": "/assets/discography/logos/CD0010.png",
+	"color": "e359be",
+	"soundcloud_track_id": "2461348608",
+	"cover": "/assets/discography/covers/CD0010.png",
+	"header": {
+		"image": "",
+		"brightness": 1,
+		"blur": 0,
+		"fade": false
+	},
+	"background": {
+		"color": "b7f5ff",
+		"image": "/assets/discography/backgrounds/CD0010.png",
+		"text_color": "2b4029",
+		"panel_color": "74d6c9",
+		"image_attachment": "fixed",
+		"panel_text_color": "000000"
+	},
+	"title": "wind run / Casio Lamb",
+	"circle": {
+		"name": "KodamaSounds",
+		"link": "/"
+	},
+	"specification": "Pressed CD / Casio Lamb 1st Album",
+	"release_date": "Dec 30th, 2026 (Comic Market 109 Day 2) [コミックマーケット109 2日目]",
+	"booth": {
+		"link": "https://x.com/4cornersdoujin",
+		"name": "Four Corners",
+		"other": " / P-19a"
+	},
+	"catalog": "KSCD-0010",
+	"price": "Event Price: 2000 yen | Bandcamp Price: 15€ | Shop Price: 2850 yen",
+	"store": {
+		"bandcamp": {
+			"name": "Bandcamp",
+			"link": "https://kodamasounds.bandcamp.com/album/wind-run"
+		},
+		"booth": {
+			"name": "BOOTH",
+			"link": "https://kodamasoft.booth.pm/items/9379288"
+		}
+	},
+	"tracklist": {
+		"01": {
+			"title": "a trip to kiki town",
+			"artist": "Casio Lamb",
+			"description": [
+				"• Composer & Arranger: Casio Lamb (KodamaSounds)",
+				"",
+				"• Programmed, Produced, Mixed & Mastered by Casio Lamb (KodamaSounds)",
+				"",
+				"• About this track: Originally named Tokyo Kei, a trip to kiki town predates the rest of wind run by an entire 2 and a half years. Through many failed attempts to turn it into a collab, it's time for this track to see daylight. Even though I still consider it unfinished, it has a sort of charm that I believe finishing would take away.",
+				"",
+				"BPM: 130",
+				"Time Signature: 4/4",
+				"Key: E major",
+				"Genre: KAWAII GARAGE",
+				"",
+				"https://casiolamb.bandcamp.com"
+			]
+		},
+		"02": {
+			"title": "wind run",
+			"artist": "Casio Lamb",
+			"description": [
+				"• Composer & Arranger: Casio Lamb (KodamaSounds)",
+				"",
+				"• Programmed, Produced, Mixed & Mastered by Casio Lamb (KodamaSounds)",
+				"",
+				"• About this track: Title track wind run takes its name directly from Park Bird's album Collecting Pieces. Nearly nine years ago, Park Bird set in motion my journey with music, and I finally feel like my wind run finally can hold a candle to Park Bird's track of the same name.",
+				"",
+				"BPM: 115",
+				"Time Signature: 4/4",
+				"Key: F major",
+				"Genre: BOTANICA / ELECTRONICA / GARAGE",
+				"",
+				"https://casiolamb.bandcamp.com"
+			]
+		},
+		"03": {
+			"title": "meadow",
+			"artist": "Casio Lamb",
+			"description": [
+				"• Composer & Arranger: Casio Lamb (KodamaSounds)",
+				"",
+				"• Programmed, Produced, Mixed & Mastered by Casio Lamb (KodamaSounds)",
+				"",
+				"• About this track: Sometimes it's okay to stop and smell the flowers, even if there are thousands. Casio Lamb's Meadow came to life under the simple premise of entangling messy, natural sounds and bright, airy synths. It underwent the fewest iterations during the creative process of every album track--and for that--it feels very one-of-a-kind.",
+				"",
+				"BPM: 110",
+				"Time Signature: 4/4",
+				"Key: B major",
+				"Genre: BOTANICA / FUTURE BASS",
+				"",
+				"https://casiolamb.bandcamp.com"
+			]
+		},
+		"04": {
+			"title": "insert kaomoji",
+			"artist": "Casio Lamb",
+			"description": [
+				"• Composer & Arranger: Casio Lamb (KodamaSounds)",
+				"",
+				"• Programmed, Produced, Mixed & Mastered by Casio Lamb (KodamaSounds)",
+				"",
+				"BPM: 134",
+				"Time Signature: 4/4",
+				"Key: D-sharp minor",
+				"Genre: BOTANICA / ELECTRONICA / GARAGE",
+				"",
+				"https://casiolamb.bandcamp.com"
+			]
+		},
+		"05": {
+			"title": "the world in detail",
+			"artist": "Casio Lamb",
+			"description": [
+				"• Composer & Arranger: Casio Lamb (KodamaSounds)",
+				"",
+				"• Programmed, Produced, Mixed & Mastered by Casio Lamb (KodamaSounds)",
+				"",
+				"BPM: 114 rit. 90",
+				"Time Signature: 4/4",
+				"Key: D major",
+				"Genre: BOTANICA / FUTURE BASS / AMBIENT / NOISE",
+				"",
+				"https://casiolamb.bandcamp.com"
+			]
+		},
+		"06": {
+			"title": "aviary",
+			"artist": "Casio Lamb",
+			"description": [
+				"• Composer & Arranger: Casio Lamb (KodamaSounds)",
+				"",
+				"• Programmed, Produced, Mixed & Mastered by Casio Lamb (KodamaSounds)",
+				"",
+				"BPM: 128",
+				"Time Signature: 4/4",
+				"Key: C minor",
+				"Genre: FUTURE BASS",
+				"",
+				"https://casiolamb.bandcamp.com"
+			]
+		},
+		"07": {
+			"title": "ongoing fantasy",
+			"artist": "Casio Lamb",
+			"description": [
+				"• Composer & Arranger: Casio Lamb (KodamaSounds)",
+				"",
+				"• Programmed, Produced, Mixed & Mastered by Casio Lamb (KodamaSounds)",
+				"",
+				"• About this track: After not making any progress on wind run for nearly 3 entire months, ongoing fantasy was conceptualised, written, and all but mastered in a single night. Several hours into its creation, it struck me that all drums were in mono--a mistake that lead to this tracks distinctive drums, with both ears receiving their own differing drum and bass pattern.",
+				"",
+				"BPM: 80",
+				"Time Signature: 4/4",
+				"Key: F-sharp major - F major",
+				"Genre: BOTANICA / EXPERIMENTAL DRUM AND BASS",
+				"",
+				"https://casiolamb.bandcamp.com"
+			]
+		},
+		"08": {
+			"title": "oscillate",
+			"artist": "Casio Lamb",
+			"description": [
+				"• Composer & Arranger: Casio Lamb (KodamaSounds)",
+				"",
+				"• Programmed, Produced, Mixed & Mastered by Casio Lamb (KodamaSounds)",
+				"",
+				"BPM: 105",
+				"Time Signature: 4/4",
+				"Key: E minor",
+				"Genre: BOTANICA / FUTURE BASS / CHIPTUNE",
+				"",
+				"https://casiolamb.bandcamp.com"
+			]
+		},
+		"09": {
+			"title": "sunshine park",
+			"artist": "Casio Lamb",
+			"description": [
+				"• Composer & Arranger: Casio Lamb (KodamaSounds)",
+				"",
+				"• Programmed, Produced, Mixed & Mastered by Casio Lamb (KodamaSounds)",
+				"",
+				"BPM: 120 rit. 100",
+				"Time Signature: 4/4",
+				"Key: C major",
+				"Genre: ELECTRONICA",
+				"",
+				"https://casiolamb.bandcamp.com"
+			]
+		},
+		"10": {
+			"title": "nyoirinji",
+			"artist": "Casio Lamb",
+			"description": [
+				"• Composer & Arranger: Casio Lamb (KodamaSounds)",
+				"",
+				"• Programmed, Produced, Mixed & Mastered by Casio Lamb (KodamaSounds)",
+				"",
+				"• About this track: Nyoirinji Temple, Ogori, Fukuoaka, Japan--a Nara period temple that venerates frogs in the modern day. Borrowing its namesake, the track nyoirinji contains field recordings of the temple's wind chimes and distant conversation in Japanese. ",
+				"",
+				"BPM: 110",
+				"Time Signature: 4/4",
+				"Key: G major",
+				"Genre: NOISE / POST ROCK",
+				"",
+				"https://casiolamb.bandcamp.com"
+			]
+		},
+		"11": {
+			"title": "aviary (Raphtalix Remix)",
+			"artist": "Casio Lamb Remixed by Raphtalix",
+			"description": [
+				"• Composer: Casio Lamb (KodamaSounds)",
+				"• Arranger & Remixer: Raphtalix (KodamaSounds / Hyperaxis Collective)",
+				"",
+				"• Programmed, Produced & Mixed by Raphtalix (KodamaSounds / Hyperaxis Collective)",
+				"• Mastering Engineer: Casio Lamb (KodamaSounds)",
+				"",
+				"• Used Software: FL Studio 2026",
+				"• Used VSTs & Samples: Serum 2, Bohemian Violin, Bohemian Cello",
+				"",
+				"• About this track: Thank you so much to Casio Lamb and KodamaSounds for giving me the opportunity to be part of this album! It's really an honor, and I've had a lot of fun working on this remix. It's probably one of the most enjoyable projects I've worked on so far! For the remix, I wanted to combine progressive house and trance elements to give it a more emotional feel. I also took some inspiration from Air2Earth and Embers Melody releases while working on it. I'm really happy with how the track turned out, and I hope you enjoy it too!",
+				"",
+				"BPM: 130",
+				"Time Signature: 4/4",
+				"Key: C minor",
+				"Genre: Progressive House",
+				"",
+				"https://x.com/Raphtalix"
+			]
+		},
+		"12": {
+			"title": "wind run (はがね Remix)",
+			"artist": "Casio Lamb Remixed by はがね",
+			"description": [
+				"• Composer: Casio Lamb (KodamaSounds)",
+				"• Arranger & Remixer: はがね (Koutetsu Ongen)",
+				"",
+				"• Programmed, Produced & Mixed by はがね (Koutetsu Ongen)",
+				"• Mastering Engineer: Casio Lamb (KodamaSounds)",
+				"",
+				"• Used Software:  FL Studio 2026",
+				"• Used VSTs & Samples: Serum 2, Bohemian Violin, Bohemian Cello",
+				"",
+				"• About this track: The track revolves around an original melody that gets transformed and evolves throughout. ",
+				"",
+				"BPM: 138",
+				"Time Signature: 4/4",
+				"Key: N/A",
+				"Genre: Breakbeat",
+				"",
+				"https://steelplus.bandcamp.com/music"
+			]
+		}
+	},
+	"youtube_id": "NVCBA5n6L5A",
+	"credits": {
+		"1": {
+			"role": "Composer, Arranger, Logo Design & Crossfade Video",
+			"id": "Casio Lamb"
+		},
+		"2": {
+			"role": "Remixer",
+			"id": "Raphtalix"
+		},
+		"3": {
+			"role": "Remixer",
+			"id": "HAGANE"
+		},
+		"4": {
+			"role": " Illustration",
+			"id": "57_dayo"
+		},
+		"5": {
+			"role": "Audio Crossfade",
+			"id": "Volumetrique"
+		},
+		"6": {
+			"role": "CD Layout",
+			"id": "Zeth"
+		},
+		"7": {
+			"role": "Supervisor & Planner",
+			"id": "Fivda"
+		},
+		"8": {
+			"role": "Japanese Translator",
+			"id": "Yanis"
+		},
+		"9": {
+			"role": "Web",
+			"id": "Doggibelle"
+		}
+	},
+	"footer": "All music and visuals owned by KodamaSounds and their respective artists",
+	"description": {
+		"en": "Casio Lamb's debut album wind run is an intimate culmination of classic kawaii future bass, gossamer botanica, and intentionally flawed writing. wind run exists as a project that explores the interplay between natural, imperfect sounds and the formulaic electronic expectations that blossomed in the 2010s. A personal note from Casio Lamb: \"This album was a long time in the making, it has seen many forms and there are multiple tracks that simply might never see the light of day. The writing on this album is heavily influenced by my own personal struggles, and yet it contains a lot of field samples and recordings from the happiest time of my life -- my time spent in Japan.\"\n",
+		"jp": "Casio Lambのデビューアルバム『wind run』は、クラシックなKawaii Future Bass、繊細で透き通るようなbotanica、そしてあえて不完全さを残した楽曲制作が織りなす、親密な音楽作品です。2010年代に花開いた、定型化されたエレクトロニックミュージックの価値観と、自然で不完全なサウンドとの相互作用を探求するプロジェクトとして制作されました。Casio Lambからのメッセージ：「このアルバムは長い時間をかけて制作してきたもので、その姿を何度も変えてきました。世に出ることのないまま終わるかもしれない楽曲もいくつかあります。本作の楽曲制作には、自分自身が抱えてきた苦悩が色濃く反映されています。一方で、人生で最も幸せだった時期――日本で過ごした日々に録音した、たくさんのフィールドサンプルや音声も収録されています。」"
+	}
+}
